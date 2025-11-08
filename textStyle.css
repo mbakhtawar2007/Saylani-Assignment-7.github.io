@@ -1,0 +1,39 @@
+/* Center align the main heading and apply color using HEX */
+h1 {
+    text-align: center;
+    color: #0066cc;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Style for main paragraph */
+p::first-letter {
+    font-size: 2em;
+    color: red;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+p::first-line {
+    color: blue;
+    font-style: italic;
+}
+
+/* Bonus paragraph with different style */
+.bonus::first-letter {
+    font-size: 2.5em;
+    color: rgb(0, 128, 0);
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.bonus::first-line {
+    color: #ff6600;
+    font-style: italic;
+}
+
+body {
+    background-color: #f5f9ff;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    padding: 30px;
+}
